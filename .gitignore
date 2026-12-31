@@ -1,0 +1,12 @@
+gis/out/
+node_modules/
+web/dist/
+web/test-results/
+web/playwright-report/
+build/
+.gradle/
+.kotlin/
+local.properties
+*.local.mjs
+*.log
+.env
